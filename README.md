@@ -52,26 +52,19 @@ analise-churn-bancario-wias/
 
 ---
 
-## 📈 Visualizações Executivas | Executive Visuals (Padrão WIAS)
+## 📈 Visualizações Executivas (Padrão Visual WIAS)
 
-> 🔗 **Acesse o notebook interativo completo e comentado no Kaggle:**  
-> [Analise de Churn Bancario | Bank Churn (PT/EN) — Kaggle](https://www.kaggle.com/code/wagnerssouza/analise-de-churn-bancario-bank-churn-pt-en)
+### 1. Churn por País e Gênero
+![Churn por País e Gênero](grafico_01_churn_pais_genero.png)
 
-### 1. Evasão por País e Gênero | Churn by Country & Gender
-*Alemanha lidera a evasão bancária, com pico de 37,6% no público feminino.*  
-![Churn por País e Gênero](04_graficos_wias/grafico_01_churn_pais_genero.png)
+### 2. Churn e Saldo em Risco por Faixa Etária
+![Churn por Faixa Etária](grafico_02_churn_faixa_etaria.png)
 
-### 2. Evasão e Saldo em Risco por Faixa Etária | Churn & Balance at Risk by Age Group
-*A evasão dispara a partir dos 40 anos e atinge 56% na faixa de 50 a 59 anos.*  
-![Churn por Faixa Etária](04_graficos_wias/grafico_02_churn_faixa_etaria.png)
+### 3. Efeito da Quantidade de Produtos Contratados
+![Churn por Produtos](grafico_03_churn_produtos.png)
 
-### 3. Retenção por Quantidade de Produtos | Retention by Number of Products
-*2 produtos representam o ponto ideal de retenção (7,6%), enquanto 3 e 4 produtos colapsam acima de 82%.*  
-![Churn por Quantidade de Produtos](04_graficos_wias/grafico_03_churn_produtos.png)
-
-### 4. Mapa de Calor Financeiro | Financial Risk Heatmap
-*Alemanha (40–59 anos) concentra $ 63,4M em risco — 34,15% de todo o prejuízo do banco.*  
-![Mapa de Calor Financeiro](04_graficos_wias/grafico_04_heatmap_saldo_risco.png)
+### 4. Mapa de Calor Financeiro (País × Faixa Etária)
+![Mapa de Calor Financeiro](grafico_04_heatmap_saldo_risco.png)
 
 ---
 
