@@ -97,9 +97,7 @@ analise-churn-bancario-wias/
 
 ---
 
-## 🤝 Contato | Let's Connect
-
+### 🤝 Contato | Let's Connect
 * **Website:** [wias.com.br](https://wias.com.br)
 * **Kaggle:** [kaggle.com/wagnerssouza](https://www.kaggle.com/wagnerssouza)
-* **GitHub:** [github.com/WagnerSSouzaDC](https://github.com/WagnerSSouzaDC)
-* **LinkedIn:** Wagner Silva de Souza
+* **LinkedIn:** [linkedin.com/in/wagnersilvadesouza](https://www.linkedin.com/in/wagnersilvadesouza)
